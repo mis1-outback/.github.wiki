@@ -1,1 +1,3 @@
-사이드 하나 추가요
+# Pages
+
+[Home](https://github.com/mis1-outback/.github/wiki)
